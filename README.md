@@ -4,7 +4,7 @@ A static responsive website for a mobile app developer, ready to customize and d
 
 ## Before publishing
 
-1. Developer identity and email are already configured. Review `assets/config.js` and HTML content if your public details change.
+1. Developer identity and email are already configured. Review `config.js` and HTML content if your public details change.
 2. The four Android applications and their Google Play links were taken from the supplied developer profile (checked 1 January 2027). Maintain these listings and the matching options in `support.html` as your portfolio changes. The illustrative phone is a design mockup, not a screenshot of a real published app.
 3. Edit `privacy.html` carefully. It is a checklist-style privacy policy template, NOT a finished compliant policy. Fill every placeholder based on actual data collection, retention, SDKs, user audience, consent choices, and applicable obligations. Remove the template notice only once finalized. For different apps with different practices, create separate app-specific policy pages. Confirm store data-safety/privacy disclosures match the policy.
 4. Your supplied AdMob publisher entry is already configured in `app-ads.txt`. Confirm it matches your AdMob account before publishing.
@@ -22,7 +22,7 @@ Then open http://localhost:8000/ . Stop with Ctrl+C.
 
 1. Create or sign in to a GitHub account at https://github.com/ .
 2. Create a public repository named **YOUR-GITHUB-USERNAME.github.io** (for example, `mydeveloper.github.io`). Use your actual GitHub login.
-3. Extract this ZIP. Upload the *contents* of the developer-website folder directly to the repository's root, not the enclosing folder or a nested project path. Include `assets/`, `.nojekyll` (hidden file, create it manually if your upload omits it), HTML files, text files and README.
+3. Extract this ZIP into a folder. Upload all the extracted files directly to the repository root (not the enclosing folder). Include the CSS, both JavaScript files, HTML files, text files, README and `.nojekyll` (hidden file; create it manually if your upload omits it). All files are in the same directory; no assets folder is needed.
 4. Commit your files to the main branch.
 5. In the repository, choose Settings > Pages. Under Build and deployment, select Deploy from a branch, then main and /(root), and Save.
 6. Wait until deployment succeeds. Open https://YOUR-GITHUB-USERNAME.github.io/ in an incognito browser. Verify all pages and your configured support email.
@@ -58,9 +58,9 @@ The privacy page links to the existing store-listed privacy URLs, but their poli
 - privacy.html — Privacy policy template
 - support.html — App support and FAQ
 - contact.html — Contact page
-- assets/style.css — Responsive styling
-- assets/config.js — Developer identity configuration
-- assets/script.js — Mobile menu, app filters and email-draft forms
+- style.css — Responsive styling
+- config.js — Developer identity configuration
+- script.js — Mobile menu, app filters and email-draft forms
 - app-ads.txt — Configured with your supplied AdMob publisher entry
 - robots.txt — Allows crawlers
 - .nojekyll — GitHub Pages static publishing marker

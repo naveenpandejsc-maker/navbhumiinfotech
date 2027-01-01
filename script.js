@@ -11,7 +11,7 @@
   document.querySelectorAll('[data-email]').forEach(el=>{
     el.textContent = cfg.email || '[Support email]';
     if (hasEmail) el.href = 'mailto:' + cfg.email;
-    else {el.removeAttribute('href');el.title='Replace the sample email in assets/config.js';}
+    else {el.removeAttribute('href');el.title='Replace the sample email in config.js';}
   });
   const menu = document.querySelector('.menu'), nav = document.querySelector('.nav');
   if(menu && nav) {
@@ -37,7 +37,7 @@
     form.addEventListener('submit',e=>{
       e.preventDefault();
       const status=document.querySelector('#form-status');
-      if(!hasEmail){status.textContent='This template is not configured yet. Set the public support email in assets/config.js before sending.';return;}
+      if(!hasEmail){status.textContent='This template is not configured yet. Set the public support email in config.js before sending.';return;}
       const data=new FormData(form);
       const subject=(data.get('topic')||'App support')+(data.get('app')?' — '+data.get('app'):'');
       const body=['Name: '+data.get('name'),'Reply email: '+data.get('email'),data.get('app')?'App: '+data.get('app'):'',data.get('device')?'Device / app version: '+data.get('device'):'','',data.get('message')].filter(Boolean).join('\n');
